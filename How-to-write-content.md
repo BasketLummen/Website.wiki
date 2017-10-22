@@ -74,6 +74,8 @@ In the text fields above, describe what the suggested document is about. E.g.
 * `Basketba(bbe)l october`
 * `This time the basketba(bbe)l introduces our new coaches`
 
+Supply a name for the branch of this pull request: suggested name should be in the `title-with-dashes` format.
+
 Then click: `Commit new file`
 
 Once the pull request is committed, it's up to the reviewers to review the content and approve it, or request changes. If you want a specific reviewer to review the content, you can select this person in the top right corner in the reviewers pane.
