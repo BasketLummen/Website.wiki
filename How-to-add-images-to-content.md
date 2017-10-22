@@ -1,5 +1,7 @@
 The easiest way to add images to a content document is to first create the document as a pull request, as outlined in [How to write content](how-to-write-content).
 
+Once you have a pull request, perform the following steps.
+
 ## Navigate to the right location
 
 Navigate to the `Code` tab and select the `Branch` dropdown. In that dropdown, select the name you gave to the branch of the pull request. Probably something similar to 'title-with-dashes'.
