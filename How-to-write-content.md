@@ -13,7 +13,7 @@ Click `Create new file`.
 
 ## File name
 
-File names should be in the format: `yyyy-mm-dd-title` where all spaces in the title are replaced by the `-` sign and the date represent the date that the content item should become visible on the site.
+File names should be in the format: `yyyy-mm-dd-title.markdown` where all spaces in the title are replaced by the `-` sign and the date represent the date that the content item should become visible on the site.
 
 ## Document header
 
