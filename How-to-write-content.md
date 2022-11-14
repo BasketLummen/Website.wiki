@@ -2,7 +2,7 @@ Anyone can suggest content for the www.basketlummen.be website. But before you c
 
 ## Create a new markdown document
 
-Go to the tab called `Code`.
+Go to the tab called `Code` on https://github.com/BasketLummen/Website.
 
 Navigate to the correct location for the content type that you want to create.
 
