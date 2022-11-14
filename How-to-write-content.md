@@ -8,6 +8,7 @@ Navigate to the correct location for the content type that you want to create.
 
 * **Blog posts**: `blog > _posts`
 * **News items**: `news > _posts`
+* **Landing page**: e.g. `athenas > index.md`
 
 Click `Create new file`.
 
