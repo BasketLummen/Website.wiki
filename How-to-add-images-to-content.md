@@ -10,6 +10,7 @@ Once the branch is switched, navigate to the correct location for the content ty
 
 * **Blog posts**: `blog > img`
 * **News items**: `news > img`
+* **Partners**: `img > partners`
 
 Click the `Upload files` button.
 
